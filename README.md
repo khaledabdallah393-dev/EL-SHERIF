@@ -22,8 +22,8 @@
 window.AL_SHAREEF_CONFIG = {
   SUPABASE_URL: "https://YOUR-PROJECT.supabase.co",
   SUPABASE_ANON_KEY: "YOUR-SUPABASE-ANON-KEY",
-  WHATSAPP_NUMBER: "201xxxxxxxxx", // رقم واتساب بصيغة دولية دون +
-  PHONE_NUMBER: "01xxxxxxxxx"
+  WHATSAPP_NUMBER: "201111198037", // رقم واتساب بصيغة دولية دون +
+  PHONE_NUMBER: "0453339331"
 };
 ```
 **مهم:** لا تضع `service_role` key في `config.js` أو أي ملف يتم نشره. استخدم anon/publishable key فقط.
